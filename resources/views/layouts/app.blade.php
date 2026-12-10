@@ -1,51 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>@yield('title', 'Scott Tatto')</title>
-
-  <!-- Estilos e Bibliotecas -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
-
-  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            primary: "#1c1c1c",
-            secondary: "#f5f5dc",
-            accent: "#ffffff",
-          },
-        }
-      }
-    }
-  </script>
-
-  <link rel="stylesheet" href="{{ asset('css/app.css') }}">
-  <script defer src="{{ asset('js/app.js') }}"></script>
-  <script defer src="{{ asset('js/form.js') }}"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#151515">
+    <meta name="description" content="Scott Tattoo Studio — tatuagens autorais, atendimento personalizado e agendamento direto pelo WhatsApp.">
+    <title>@yield('title', 'Scott Tattoo Studio | Arte na pele')</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-
 <body>
-  @yield('content')
-
-  <script>
-    AOS.init({
-      offset: 200,
-      duration: 600,
-      easing: 'ease-in-out',
-      once: false,
-    });
-  </script>
-
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    @yield('content')
 </body>
-
 </html>
