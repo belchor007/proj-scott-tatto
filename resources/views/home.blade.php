@@ -24,7 +24,9 @@
 
 <main id="conteudo">
     <section class="hero" id="inicio">
-        <div class="hero-image" role="img" aria-label="Detalhe de uma sessão de tatuagem no estúdio"></div>
+        <div class="hero-image" aria-hidden="true">
+            <img src="{{ asset('images/execucao.jpg') }}" alt="" fetchpriority="high">
+        </div>
         <div class="hero-shade"></div>
         <div class="hero-content">
             <p class="eyebrow"><span></span> TATUAGEM AUTORAL · ATENDIMENTO PERSONALIZADO</p>
