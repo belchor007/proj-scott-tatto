@@ -1,6 +1,6 @@
-# Scott Tattoo Studio
+# Tattoo as Art
 
-Site institucional do Scott Tattoo Studio, feito com Laravel, Blade, Vite e Tailwind CSS.
+Site institucional do Tattoo as Art, feito com Laravel, Blade, Vite e Tailwind CSS.
 
 ## Requisitos
 

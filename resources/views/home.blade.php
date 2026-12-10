@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
-@section('title', 'Scott Tattoo Studio | Arte na pele')
+@section('title', 'Tattoo as Art | Arte na pele')
 
 @section('content')
 <header class="site-header">
     <div class="header-inner">
-        <a class="brand" href="#inicio" aria-label="Scott Tattoo Studio — início">
+        <a class="brand" href="#inicio" aria-label="Tattoo as Art — início">
             <span class="brand-mark" aria-hidden="true">S</span>
-            <span>SCOTT <small>TATTOO STUDIO</small></span>
+            <span>TATTOO <small>AS ART</small></span>
         </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
             <span class="sr-only">Abrir menu</span>
@@ -47,7 +47,7 @@
                 <h2>Uma tattoo com<br><em>significado próprio.</em></h2>
             </div>
             <div class="intro-copy">
-                <p>Com um olhar atento para cada história, Pedro Scott cria artes personalizadas e exclusivas. Do primeiro esboço aos cuidados depois da sessão, cada etapa é conduzida com atenção, diálogo e respeito à sua individualidade.</p>
+                <p>Com um olhar atento para cada história, o estúdio cria artes personalizadas e exclusivas. Do primeiro esboço aos cuidados depois da sessão, cada etapa é conduzida com atenção, diálogo e respeito à sua individualidade.</p>
                 <a class="text-link text-link-dark" href="#agendamento">Conte sua ideia <span aria-hidden="true">↗</span></a>
             </div>
         </div>
@@ -114,7 +114,7 @@
             <a class="button button-light" href="https://www.openstreetmap.org/?mlat=-15.869&mlon=-48.020#map=16/-15.869/-48.020" target="_blank" rel="noopener noreferrer">Abrir mapa <span aria-hidden="true">↗</span></a>
         </div>
         <div class="map-frame">
-            <iframe title="Mapa da região do Scott Tattoo Studio" src="https://www.openstreetmap.org/export/embed.html?bbox=-48.03%2C-15.879%2C-48.01%2C-15.859&amp;layer=mapnik&amp;marker=-15.869%2C-48.020" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <iframe title="Mapa da região do Tattoo as Art" src="https://www.openstreetmap.org/export/embed.html?bbox=-48.03%2C-15.879%2C-48.01%2C-15.859&amp;layer=mapnik&amp;marker=-15.869%2C-48.020" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
     </section>
 
@@ -160,9 +160,9 @@
 </main>
 
 <footer class="site-footer">
-    <a class="brand brand-footer" href="#inicio"><span class="brand-mark" aria-hidden="true">S</span><span>SCOTT <small>TATTOO STUDIO</small></span></a>
+    <a class="brand brand-footer" href="#inicio"><span class="brand-mark" aria-hidden="true">S</span><span>TATTOO <small>AS ART</small></span></a>
     <p>Arte que conta a sua história.</p>
     <a class="footer-top" href="#inicio">Voltar ao topo ↑</a>
-    <small class="copyright">© {{ date('Y') }} Scott Tattoo Studio</small>
+    <small class="copyright">© {{ date('Y') }} Tattoo as Art</small>
 </footer>
 @endsection
