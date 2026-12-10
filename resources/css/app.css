@@ -55,7 +55,6 @@ h1 em, h2 em { color: var(--accent); font-weight: 500; }
 .text-link { display: inline-flex; align-items: center; gap: 12px; color: #fff; font-size: 12px; font-weight: 600; }
 .text-link span { color: var(--accent); font-size: 17px; }
 .text-link-dark { color: var(--ink); }
-.hero-index { position: absolute; right: 32px; bottom: 28px; color: rgba(255,255,255,.72); font-size: 9px; letter-spacing: .18em; }
 .section-pad { padding: 100px max(32px, calc((100% - 1176px) / 2)); }
 .intro { background: var(--paper); }
 .section-kicker { display: flex; align-items: center; gap: 13px; color: var(--muted); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
@@ -156,8 +155,7 @@ h1 em, h2 em { color: var(--accent); font-weight: 500; }
     .hero-content .eyebrow { max-width: 260px; }
     .hero-copy { max-width: 350px; font-size: 14px; }
     .hero-actions { align-items: flex-start; flex-direction: column; gap: 20px; }
-    .hero-index { right: 20px; bottom: 20px; font-size: 8px; }
-    .section-pad { padding: 68px 20px; }
+.section-pad { padding: 68px 20px; }
     .intro-grid, .process, .location { grid-template-columns: 1fr; gap: 28px; margin-top: 40px; }
     .intro-copy { padding: 0; }
     .feature-strip { grid-template-columns: 1fr; gap: 18px; margin-top: 42px; }

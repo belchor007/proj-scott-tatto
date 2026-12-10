@@ -37,7 +37,6 @@
                 <a class="text-link" href="#trabalhos">Conheça os trabalhos <span aria-hidden="true">↓</span></a>
             </div>
         </div>
-        <span class="hero-index" aria-hidden="true">SCOTT TATTOO — 01 / 04</span>
     </section>
 
     <section class="intro section-pad" id="sobre">
